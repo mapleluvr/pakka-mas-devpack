@@ -1,0 +1,36 @@
+{
+  "source": "Pakka domain extraction candidate; exact dependency artifacts identified below",
+  "purpose": "Fixed public SDK development consumers; no source checkout resolution",
+  "packages": [
+    {
+      "name": "@pakka/agent",
+      "file": "pakka-agent-0.7.0.tgz",
+      "sha256": "50457a237934cc075ff15a0f9867b28f480640260dcc256f9b1db99ef59197c1"
+    },
+    {
+      "name": "@pakka/client",
+      "file": "pakka-client-0.1.0.tgz",
+      "sha256": "b6f9b5b781e4b1005155d501c12c1bba8026d708cd1f8bf0a77173faeb0cfdf5"
+    },
+    {
+      "name": "@pakka/mas",
+      "file": "pakka-mas-0.4.0.tgz",
+      "sha256": "c18a09da15ebbc8f213672de7ddb617ecd2dac62d725314391a4fa7a56cd6ffa"
+    },
+    {
+      "name": "@pakka/protocol",
+      "file": "pakka-protocol-0.1.0.tgz",
+      "sha256": "803b11d5ab7092912a61592f399dfb85678d0b6119690f4b764b568bc7575671"
+    },
+    {
+      "name": "@pakka/server",
+      "file": "pakka-server-0.6.0-79528335f9436576.tgz",
+      "sha256": "79528335f9436576f7a9946813b6b05d4623e993060697d8a6f5f5f31ce7a9f1"
+    },
+    {
+      "name": "@pakka/webui",
+      "file": "pakka-webui-0.1.0-7b3a26ed73b76ffe.tgz",
+      "sha256": "7b3a26ed73b76ffe92ddfac92a85de92f222e40bfae7b7ab264795c127934897"
+    }
+  ]
+}
