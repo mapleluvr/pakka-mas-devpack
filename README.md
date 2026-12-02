@@ -42,4 +42,4 @@ const contributions = [masServerContribution({
 
 当前版本不注册旧 Board、team 命令、member sheet 或 WebUI facet。Backend 继续提供原成员的授权导航、历史、输入、配置与回执；新的可视化由后续插件设计承担。
 
-完整契约见 [API](docs/reference/MAS-DEVPack-API.md)，迁移来源与范围见 [迁移记录](docs/changes/extraction.md)。
+完整契约见 [API](docs/reference/MAS-DEVPack-API.md)，应用脚本协作流程指南与可运行双角色示例见 [MAS Workflows](docs/guides/MAS-WORKFLOWS.md) 及 [examples/workflow.mjs](examples/workflow.mjs)，迁移来源与范围见 [迁移记录](docs/changes/extraction.md)。
