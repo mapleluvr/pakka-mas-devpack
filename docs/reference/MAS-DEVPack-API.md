@@ -127,10 +127,12 @@ reference 只是数据，复制/猜测不赋予权限。工具 schema 不接受�
 
 ```ts
 import { masServerContribution } from "@pakka/mas-devpack/server";
-const contributions = [masServerContribution({
-  profiles: { researcher: ["discover", "send", "reply"] },
-  telegraphByProfile: { researcher: { communication: true } },
-})];
+const contributions = [
+	masServerContribution({
+		profiles: { researcher: ["discover", "send", "reply"] },
+		telegraphByProfile: { researcher: { communication: true } },
+	}),
+];
 // 传给 BootstrapConfig.contributions 或 WorkerConfiguration.contributions。
 ```
 
@@ -147,4 +149,4 @@ root grants 来自宿主 preset；模型创建后代的有效 grants 是自身�
 - `test/server-*.test.ts`：真实 PID、native temporary owner、旧输入拒绝、higher-profile grant 不能扩大。
 - `consumer/consumer-devpack.mjs`：隔离真实 tarball 的 native tools、撤销零 peer effect 与 worker 生命周期。
 
-使用模型工具编写协作程序，见[协作流程指南](https://github.com/mapleluvr/pakka/blob/cb6756395062f2ed095f75297757146f9f1f4814/docs/guides/MAS-WORKFLOWS.md)；HTTP/CLI 调用与授权装配见[应用指南](https://github.com/mapleluvr/pakka/blob/cb6756395062f2ed095f75297757146f9f1f4814/docs/guides/MAS-APPLICATION-API.md)。
+使用模型工具编写协作程序，见[协作流程指南](../guides/MAS-WORKFLOWS.md)；HTTP/CLI 调用与授权装配见[应用指南](https://github.com/mapleluvr/pakka/blob/cb6756395062f2ed095f75297757146f9f1f4814/docs/guides/MAS-APPLICATION-API.md)。
